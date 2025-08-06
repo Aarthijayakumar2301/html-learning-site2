@@ -1,0 +1,413 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f7;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 10px;
+}
+
+/* Header Styles */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+nav {
+  display: inline-block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+
+  color:yellow;
+}
+
+/* Page Container */
+main, .content {
+  padding: 20px;
+}
+
+/* Book Display */
+.catalog-container {
+  padding: 20px;
+  margin-left: 30px;
+  
+  
+}
+
+.category-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideIn 0.6s ease forwards;
+  position: relative;
+  color: #2c3e50;
+  padding-left: 10px;
+  border-left: 4px solid #3498db;
+}
+
+/* Animation keyframes */
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.book-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.book-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 180px;
+  border-radius: 8px;
+  box-shadow: 1px 1px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card img {
+  width: 100px;
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.book-card h4 {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.book-card p {
+  margin: 2px 0;
+}
+
+.book-card .author {
+  font-size: 14px;
+  color: #666;
+}
+
+.book-card button {
+  margin-top: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.book-card button:hover {
+  background-color: #0056b3;
+}
+
+
+
+/* Cart Sidebar */
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100%;
+  background: white;
+  color: black;
+  border-left: 2px solid #ccc;
+  padding: 20px;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.cart-sidebar h2 {
+  margin-top: 0;
+}
+
+.cart-items {
+  margin: 20px 0;
+  
+}
+
+.cart-footer {
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  
+}
+
+.cart-total {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 10px;
+  background: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.btn-primary:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Forms */
+form {
+  max-width: 400px;
+  margin: 20px;
+}
+
+form input, form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+/* Footer */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+/*login*/
+/* ---------- LOGIN FORM STYLES ---------- */
+.login-container {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #34495e;
+}
+
+.login-container input {
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 4px rgba(52, 152, 219, 0.5);
+}
+
+.login-container button {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #2980b9;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+}
+.register-link-button {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  background-color: #ecf0f1;
+  color: #2c3e50;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.register-link-button:hover {
+  background-color: #d0d7de;
+}
+
+/*index page books*/
+.book-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+.book-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card img {
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.book-image {
+  border: 3px solid #ddd;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  border-color: #2c3e50;
+}
+
+
+
+
+/*inc/sidebar*/
+.sidebar {
+  width: 250px;
+  background: url('../images/sidebar-bg.jpg') no-repeat center center / cover, #f4f4f4;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  animation: slideInSidebar 0.6s ease forwards;
+  opacity: 0;
+  transform: translateX(-30px);
+  color: #333;
+}
+
+@keyframes slideInSidebar {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+  color: #2c3e50;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  margin: 12px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  display: block;
+  border-radius: 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar ul li a:hover {
+  background-color:#2c3e50;; /* subtle yellow bg */
+  color:yellow; /* bright yellow text */
+}
+
+
+.section-heading {
+  font-size: 2em;
+  color: #444;
+  text-align: center;
+  margin: 20px 0;
+  background: #f0f8ff;
+  padding: 12px;
+  border-radius: 8px;
+  opacity: 0;
+  
+  transform: translateY(-10px);
+  animation: fadeInDown 0.6s ease-out forwards;
+}
+
+@keyframes fadeInDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
